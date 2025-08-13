@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Mephimhan.com</title>
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+  <header>
+    <div class="logo">
+      <h1>Mephimhan.com</h1>
+    </div>
+    <button id="theme-toggle">🌙</button>
+  </header>
+
+  <main class="container">
+    <!-- Sidebar -->
+    <aside class="sidebar">
+      <h2>Bộ lọc</h2>
+      <div id="genre-filters"></div>
+
+      <h2>Tìm kiếm</h2>
+      <input type="text" id="search-input" placeholder="Nhập tên phim...">
+    </aside>
+
+    <!-- Main Content -->
+    <section class="movie-list" id="movie-list"></section>
+  </main>
+  <div style="display: flex; gap: 20px; flex-wrap: wrap;">
+
+  <!-- Modal -->
+  <div class="modal" id="movie-modal">
+    <div class="modal-content">
+      <span class="close-btn">&times;</span>
+      <img id="modal-poster" src="" alt="">
+      <h2 id="modal-title"></h2>
+      <p id="modal-year"></p>
+      <p id="modal-director"></p>
+      <p id="modal-actors"></p>
+      <p id="modal-description"></p>
+    </div>
+  </div>
+
+  <script src="js/app.js"></script>
+</body>
+</html>
